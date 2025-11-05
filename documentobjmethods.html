@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Demo</title>
+    <script>
+        function docDemo() {
+            document.write("Document Title: " + document.title + "<br>");
+            document.write("URL: " + document.URL + "<br>");
+            document.write("Number of paragraphs: " + document.getElementsByTagName("p").length + "<br>");
+
+            // Changing content using getElementById
+            document.getElementById("demo").innerHTML = "Content changed using getElementById()";
+        }
+    </script>
+</head>
+<body>
+    <h2>Document Object Example</h2>
+    <p id="demo">Original paragraph content.</p>
+    <p>Another paragraph.</p>
+    <button onclick="docDemo()">Show Document Properties</button>
+</body>
+</html>

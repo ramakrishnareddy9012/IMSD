@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Week Days using Switch</title>
+    <script>
+        function showDay() {
+            let dayNum = prompt("Enter day number (1-7):");
+            let dayName;
+            switch(Number(dayNum)) {
+                case 1: dayName = "Sunday"; break;
+                case 2: dayName = "Monday"; break;
+                case 3: dayName = "Tuesday"; break;
+                case 4: dayName = "Wednesday"; break;
+                case 5: dayName = "Thursday"; break;
+                case 6: dayName = "Friday"; break;
+                case 7: dayName = "Saturday"; break;
+                default: dayName = "Invalid input"; 
+            }
+            alert("Day: " + dayName);
+        }
+    </script>
+</head>
+<body>
+    <h2>Week Days Program</h2>
+    <button onclick="showDay()">Enter Day Number</button>
+</body>
+</html>

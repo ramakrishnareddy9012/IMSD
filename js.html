@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Example</title>
+    <script>
+         
+      function greet() {
+            alert("Hello from Internal JS!");
+        }
+    </script>
+</head>
+<body>
+    <h2>JavaScript Example</h2>
+    <button onclick="greet()">Click for Internal JS</button>
+    
+    <button onclick="externalGreet()">Click for External JS</button>
+
+    <script src="external.js"></script> <!-- External JS -->
+</body>
+</html>
+<!--
+// external.js
+function externalGreet() {
+    alert("Hello from External JS!");
+}

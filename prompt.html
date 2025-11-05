@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voter Eligibility</title>
+    <script>
+        function voterCheck() {
+            let name = prompt("Enter your name:");
+            let age = prompt("Enter your age:");
+            let status = age >= 18 ? "Can Vote" : "Cannot Vote";
+
+            let table = "<table border='1'><tr><th>Name</th><th>Age</th><th>Status</th></tr>";
+            table += "<tr><td>" + name + "</td><td>" + age + "</td><td>" + status + "</td></tr></table>";
+
+            document.getElementById("result").innerHTML = table;
+        }
+    </script>
+</head>
+<body>
+    <h2>Voter Eligibility Checker</h2>
+    <button onclick="voterCheck()">Enter Details</button>
+    <div id="result"></div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date Object Example</title>
+    <script>
+        function showDate() {
+            let today = new Date();
+            let output = "Date: " + today.getDate() + "/" + (today.getMonth()+1) + "/" + today.getFullYear() + "\n";
+            output += "Day of Week: " + today.getDay() + "\n";
+            output += "Time: " + today.getHours() + ":" + today.getMinutes() + ":" + today.getSeconds();
+            alert(output);
+        }
+    </script>
+</head>
+<body>
+    <h2>Date Object Demo</h2>
+    <button onclick="showDate()">Show Current Date & Time</button>
+</body>
+</html>

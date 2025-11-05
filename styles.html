@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styles Example</title>
+    <style>
+        /* Internal CSS */
+        .internal { color: blue; font-weight: bold; }
+    </style>
+    <link rel="stylesheet" href="external.css"> <!-- External CSS -->
+</head>
+<body>
+    <h2 style="color:red;">Inline Style Example</h2> <!-- Inline -->
+    <p class="internal">This paragraph uses internal CSS.</p>
+    <p class="external">This paragraph uses external CSS.</p>
+</body>
+</html>
+<!--
+// external.css
+.external {
+    color: green;
+    font-style: italic;
+}
+-->

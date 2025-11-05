@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User-Defined Object Example</title>
+    <script>
+        // Constructor Function
+        function Student(name, age) {
+            this.name = name; // property
+            this.age = age;   // property
+
+            // method
+            this.display = function() {
+                alert("Name: " + this.name + "\nAge: " + this.age);
+            }
+
+            // accessor
+            Object.defineProperty(this, "info", {
+                get: function() { return this.name + " is " + this.age + " years old"; },
+                set: function(value) {
+                    let parts = value.split(",");
+                    this.name = parts[0];
+                    this.age = parts[1];
+                }
+            });
+        }
+
+        function showStudent() {
+            let student1 = new Student("John", 20);
+            student1.display(); // method
+            alert(student1.info); // getter
+
+            student1.info = "Alice,22"; // setter
+            student1.display();
+        }
+    </script>
+</head>
+<body>
+    <h2>User-Defined Object Demo</h2>
+    <button onclick="showStudent()">Show Object Info</button>
+</body>
+</html>

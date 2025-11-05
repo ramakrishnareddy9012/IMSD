@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Example</title>
+    <script>
+        function arrayDemo() {
+            let fruits = ["Apple", "Banana", "Cherry"];
+            alert("Original Array: " + fruits);
+
+            fruits.push("Mango"); // Add element at end
+            alert("After push: " + fruits);
+
+            fruits.pop(); // Remove last element
+            alert("After pop: " + fruits);
+
+            fruits.unshift("Orange"); // Add element at start
+            alert("After unshift: " + fruits);
+
+            fruits.shift(); // Remove first element
+            alert("After shift: " + fruits);
+
+            fruits.sort(); // Sort array
+            alert("After sort: " + fruits);
+
+            alert("Array length: " + fruits.length); // Array property
+        }
+    </script>
+</head>
+<body>
+    <h2>Array Object Properties and Methods</h2>
+    <button onclick="arrayDemo()">Show Array Operations</button>
+</body>
+</html>

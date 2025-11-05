@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loops Example</title>
+    <script>
+        function loopDemo() {
+            // Object example
+            let student = {name: "John", age: 20, course: "BCA"};
+            
+            let objOutput = "Using for-in loop:\n";
+            for (let key in student) {
+                objOutput += key + ": " + student[key] + "\n";
+            }
+            alert(objOutput);
+
+            // Array example
+            let fruits = ["Apple", "Banana", "Cherry"];
+
+            let arrOutput = "Using forEach loop:\n";
+            fruits.forEach(function(item){
+                arrOutput += item + "\n";
+            });
+            alert(arrOutput);
+
+            arrOutput = "Using for-of loop:\n";
+            for (let item of fruits) {
+                arrOutput += item + "\n";
+            }
+            alert(arrOutput);
+        }
+    </script>
+</head>
+<body>
+    <h2>Object and Array Loops</h2>
+    <button onclick="loopDemo()">Show Loops Output</button>
+</body>
+</html>

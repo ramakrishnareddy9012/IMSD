@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial and Fibonacci</title>
+    <script>
+        function factorial() {
+            let num = Number(document.getElementById("num").value);
+            let fact = 1;
+            for(let i=1; i<=num; i++){
+                fact *= i;
+            }
+            alert("Factorial of " + num + " is " + fact);
+        }
+
+        function fibonacci() {
+            let num = Number(document.getElementById("num").value);
+            let a=0, b=1, fib=[a,b];
+            for(let i=2; i<num; i++){
+                let next = a + b;
+                fib.push(next);
+                a = b;
+                b = next;
+            }
+            alert("Fibonacci Series: " + fib.slice(0,num).join(", "));
+        }
+    </script>
+</head>
+<body>
+    <h2>Factorial and Fibonacci Calculator</h2>
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="factorial()">Factorial</button>
+    <button onclick="fibonacci()">Fibonacci</button>
+</body>
+</html>

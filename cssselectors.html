@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+    <style>
+        /* Simple selectors */
+        p { color: blue; }           /* element */
+        #idExample { font-weight: bold; } /* id */
+        .classExample { font-style: italic; } /* class */
+        h2, h3 { text-decoration: underline; } /* group */
+        * { font-family: Arial; }    /* universal */
+
+        /* Combinator selectors */
+        div p { color: green; }      /* descendant */
+        div > p { font-size: 18px; } /* child */
+        h2 + p { background: yellow; } /* adjacent sibling */
+        h3 ~ p { color: red; }       /* general sibling */
+
+        /* Attribute selectors */
+        [title] { border: 1px solid black; }
+        [type="text"] { background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h2>Heading 2</h2>
+    <p title="para1">Paragraph 1</p>
+    <h3>Heading 3</h3>
+    <p>Paragraph 2</p>
+    <div>
+        <p id="idExample">Paragraph inside div with id</p>
+        <p class="classExample">Paragraph inside div with class</p>
+    </div>
+    <input type="text" title="inputBox" placeholder="Text box">
+</body>
+</html>

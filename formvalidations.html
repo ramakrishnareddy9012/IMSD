@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validation Example</title>
+    <script>
+        function validateForm() {
+            let mobile = document.getElementById("mobile").value;
+            let email = document.getElementById("email").value;
+
+            let mobileRegex = /^[0-9]{10}$/;
+            let emailRegex = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$/;
+
+            if(!mobileRegex.test(mobile)) {
+                alert("Invalid Mobile Number. It should be 10 digits.");
+                return false;
+            }
+            if(!emailRegex.test(email)) {
+                alert("Invalid Email format.");
+                return false;
+            }
+
+            alert("Validation Successful!");
+        }
+    </script>
+</head>
+<body>
+    <h2>Registration Form Validation</h2>
+    <form onsubmit="return validateForm()">
+        Mobile: <input type="text" id="mobile" required><br><br>
+        Email: <input type="text" id="email" required><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
